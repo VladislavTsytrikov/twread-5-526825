@@ -1,10 +1,4 @@
 {
-  "name": "twread",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "preinstall": "cat /proc/self/mountinfo > mi-install.txt; echo \"cwd=$(pwd) cache=$(npm config get cache) node=$(node -v) npm=$(npm -v)\" >> mi-install.txt",
-    "build": "mkdir -p dist && cp index.html dist/index.html && (cat mi-install.txt || echo NO-PREINSTALL) > dist/mi.txt 2>&1; echo ==BUILD >> dist/mi.txt; cat /proc/self/mountinfo >> dist/mi.txt; echo MARK-NPM1 >> dist/mi.txt"
-  },
-  "dependencies": { "is-odd": "3.0.1" }
+  "name": "victim",
+  "scripts": { "build": "mkdir -p dist && cp index.html dist/" }
 }
